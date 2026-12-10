@@ -1,0 +1,6 @@
+v4.4.0
+
+Ta aktualizacja zawiera różne ulepszenia i poprawki błędów, aby aplikacja działała jeszcze lepiej.
+
+* Obsługa przekształcania planszy.
+* Młynek (9 pionków): wbudowane pliki Perfect Database dla pierwszych 8 ruchów.

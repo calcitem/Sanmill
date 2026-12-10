@@ -1,0 +1,3 @@
+v1.1.19
+
+* Wolontariusze mogą pomagać w tłumaczeniu w naszym POEditorze.

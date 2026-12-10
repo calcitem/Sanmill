@@ -1,0 +1,7 @@
+v3.4.0
+
+1. Dodano ustawienie opóźnienia odpowiedzi AI. Jeśli AI rusza się zbyt szybko i trudno dostrzec ruchy, zwiększ tę wartość.
+
+2. Naprawiono błąd, przez który ruch tworzący młynek nie zawsze był pokazywany najpierw, tylko razem ze zbiciem, przez co nie było widać, jak AI ułożyło młynek.
+
+3. Naprawiono błąd, przez który czerwone kółko zaznaczenia nie przechodziło na nowy pionek po dotknięciu innego pionka.

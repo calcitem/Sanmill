@@ -1,0 +1,3 @@
+v3.4.2
+
+Naprawiono podwójne wyświetlanie okna z wynikiem gry.

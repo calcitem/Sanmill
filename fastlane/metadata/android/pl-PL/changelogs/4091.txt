@@ -1,0 +1,3 @@
+v4.7.0
+
+Wydajność silnika AI wzrosła o 23%.

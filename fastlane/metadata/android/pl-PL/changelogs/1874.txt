@@ -1,0 +1,4 @@
+v1.0.17
+
+* Możliwość ustawienia rozmiaru czcionki (działa po ponownym uruchomieniu aplikacji).
+* Wyciszenie przy cofaniu ruchów (konfigurowalne).

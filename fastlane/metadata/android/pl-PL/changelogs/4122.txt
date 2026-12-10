@@ -1,0 +1,3 @@
+v4.10.0
+
+Bieżąca pozycja jest wyróżniona na liście ruchów.

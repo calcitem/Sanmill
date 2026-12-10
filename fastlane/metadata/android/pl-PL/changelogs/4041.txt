@@ -1,0 +1,7 @@
+v4.3.0
+
+Ta aktualizacja zawiera różne ulepszenia i poprawki błędów, aby aplikacja działała jeszcze lepiej.
+
+* Wyświetlanie numerów na pionkach.
+* Zapisywanie obrazów planszy w galerii (tylko Android 10 i nowszy).
+* Ulepszono AI.

@@ -1,0 +1,3 @@
+v4.15.0
+
+Zmieniono silnik gry, aby unikał powtarzalnych remisów i grał bardziej agresywnie i różnorodnie.

@@ -1,0 +1,3 @@
+v3.5.13
+
+Naprawiono czasowy brak reakcji przycisku listy ruchów.

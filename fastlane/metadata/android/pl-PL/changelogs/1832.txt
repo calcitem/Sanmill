@@ -1,0 +1,3 @@
+v1.0.11
+
+* Obsługa ruchu do przodu, cofnięcia wszystkich ruchów i przejścia do końca.

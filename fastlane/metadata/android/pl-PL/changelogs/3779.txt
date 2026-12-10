@@ -1,0 +1,5 @@
+v3.8.0
+
+* Możliwość wyboru obrazu tła.
+* AI grające białymi jest sprytniejsze w 5. i 6. ruchu.
+* Ulepszono lokalizację portugalską (Brazylia).

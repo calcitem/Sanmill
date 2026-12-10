@@ -1,0 +1,3 @@
+v1.0.21
+
+* Obsługa eksportu i importu partii.

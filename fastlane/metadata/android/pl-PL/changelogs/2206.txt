@@ -1,0 +1,5 @@
+v1.1.39
+
+* Wzmocniono AI w fazie przesuwania.
+* Ulepszono tłumaczenia francuskie i węgierskie.
+* Android 4.1.x nie jest już obsługiwany.

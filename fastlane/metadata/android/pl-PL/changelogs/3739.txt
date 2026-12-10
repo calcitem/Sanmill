@@ -1,0 +1,6 @@
+v3.7.0
+
+* Ulepszono tłumaczenia wielu języków.
+* Aplikacja Qt oficjalnie obsługuje wczytywanie bazy Perfect Database.
+  Aplikacje mobilne na razie nie obsługują wczytywania Perfect Database.
+  Aby z niej korzystać, pobierz wersję programu na komputer.

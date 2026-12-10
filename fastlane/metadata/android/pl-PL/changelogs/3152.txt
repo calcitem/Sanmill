@@ -1,0 +1,7 @@
+v2.0.13
+
+* Udostępnianie GIF-ów.
+* Wyłączono gesty na ekranie gry.
+* Dodano cień niepostawionym i zbitym pionkom.
+* Ikony paska stanu mają teraz kolor biały.
+* Poprawiono rozmyte krawędzie pionków na brzegu planszy.

@@ -1,0 +1,4 @@
+v1.1.42
+
+* Dodano tłumaczenie ukraińskie.
+* Ulepszono tłumaczenie portugalskie (Brazylia).

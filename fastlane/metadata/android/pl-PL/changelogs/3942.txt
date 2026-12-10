@@ -1,0 +1,3 @@
+v4.1.0
+
+* Naprawiono niedziałający algorytm losowy przy wyłączonej bazie Perfect Database.

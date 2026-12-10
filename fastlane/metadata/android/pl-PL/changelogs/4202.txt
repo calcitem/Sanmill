@@ -1,0 +1,4 @@
+v4.14.0
+
+* Obsługa zasad rosyjskich.
+* Dostępność: poprawiono błędne odczytywanie notacji planszy przez czytnik ekranu.

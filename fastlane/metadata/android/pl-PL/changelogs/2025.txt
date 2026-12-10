@@ -1,0 +1,4 @@
+v1.1.12
+
+* Ulepszono tłumaczenie perskie.
+* Dodano tłumaczenie na chiński tradycyjny.

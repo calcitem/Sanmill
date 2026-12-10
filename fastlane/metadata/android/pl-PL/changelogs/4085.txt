@@ -1,0 +1,3 @@
+v4.6.1
+
+Naprawiono brak możliwości otwarcia plików PGN, gdy aplikacja była już uruchomiona.
