@@ -1,0 +1,5 @@
+v1.1.8
+
+* Poprawiono wygląd menu w językach pisanych od prawej do lewej.
+* Ulepszono teksty angielskie.
+* W menu pokazywana jest nazwa języka zamiast jego kodu.

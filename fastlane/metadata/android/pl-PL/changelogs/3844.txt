@@ -1,0 +1,3 @@
+v4.0.2
+
+Połączono tradycyjne AI z bazą Perfect Database.

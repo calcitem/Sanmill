@@ -1,0 +1,3 @@
+v4.0.1
+
+Naprawiono brak szybkich zwycięstw Perfect AI.

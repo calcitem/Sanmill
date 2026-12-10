@@ -1,0 +1,3 @@
+v1.1.7
+
+* Dodano maszynowe tłumaczenia na hindi, włoski, polski i turecki.

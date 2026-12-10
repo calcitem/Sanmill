@@ -1,0 +1,8 @@
+v1.1.38
+
+* Ustawienie zdejmowania niepostawionego pionka – jeśli gracz ułoży młynek w fazie stawiania, może zdjąć niepostawiony pionek przeciwnika i wykonać kolejny ruch.
+* Obsługa zasady N ruchów w końcówce.
+* Warunek zasady N ruchów zmieniono z > na =.
+* Ustawienie trzykrotnego powtórzenia pozycji.
+* Możliwość ustawienia stylu i szerokości punktów.
+* Obsługa importu listy ruchów z GoldToken.

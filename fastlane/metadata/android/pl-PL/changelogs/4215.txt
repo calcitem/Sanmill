@@ -1,0 +1,3 @@
+v4.14.3
+
+Naprawiono błąd, przez który gracz mógł zdjąć pionek z młynka, nawet gdy zasady na to nie pozwalały.

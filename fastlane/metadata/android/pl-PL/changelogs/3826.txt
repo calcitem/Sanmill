@@ -1,0 +1,5 @@
+v4.0.0
+
+- Dodano obsługę Perfect AI, które stawia większe wyzwanie. Podziękowania dla Gábora Gévaya i Gábora Dannera.
+- Możliwość przenoszenia plików PGN z telefonu na komputer.
+- Aktualizacja do wyglądu Material3.

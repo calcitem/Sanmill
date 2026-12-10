@@ -1,0 +1,3 @@
+v1.1.3
+
+* Wysyłanie raportu e-mailem po awarii działa na urządzeniach z Androidem 11.

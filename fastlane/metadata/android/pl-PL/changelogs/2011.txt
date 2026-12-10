@@ -1,0 +1,6 @@
+v1.1.10
+
+* Poprawiono strzałki opcji w językach RTL.
+* Ulepszono tłumaczenie perskie (w toku).
+* Ulepszono teksty angielskie.
+* Dodano maszynowe tłumaczenia na bułgarski, bengalski, duński, grecki, estoński, fiński, gudżarati, chorwacki, indonezyjski, litewski, łotewski, macedoński, malajski, niderlandzki, słowacki, słoweński, albański, serbski, szwedzki, telugu i tajski.

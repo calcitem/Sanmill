@@ -1,0 +1,3 @@
+v1.0.8
+
+* Obsługa cofania ruchów. Możesz cofnąć zły ruch i wykonać inny, lepszy.

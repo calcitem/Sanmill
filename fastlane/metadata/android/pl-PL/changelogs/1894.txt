@@ -1,0 +1,5 @@
+v1.0.20
+
+* Obsługa wariantów z dziesięcioma i jedenastoma pionkami.
+* Możesz ustawić, przy ilu pozostałych pionkach można „latać”.
+* Dodano pasek nawigacji po historii.

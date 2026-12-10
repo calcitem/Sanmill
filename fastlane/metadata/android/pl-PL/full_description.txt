@@ -1,16 +1,56 @@
-Program A Nine Men's Morris (i jego warianty).
+Klasyczny młynek w nowym wydaniu
 
-Zasady:
+Odkryj na nowo strategię młynka, znanego też jako gra w młyn, w tej cyfrowej wersji. Niezależnie od tego, czy masz doświadczenie, czy dopiero zaczynasz, ta aplikacja pozwala nauczyć się tej ponadczasowej gry planszowej i czerpać z niej radość.
 
-* Gracz, który ustawia trzy swoje piony na linii planszy, ma młyn i może usunąć pion(y) przeciwnika.
-* Każdy gracz redukuje do dwóch elementów i nie ma możliwości tworzenia nowych młynów, a tym samym przegrywa grę.
-* Jeśli gracz nie może poruszyć jednym ze swoich elementów (jest zablokowany), przegrywa grę.
+Poznaj funkcje stworzone z myślą o nauce, treningu i dopasowaniu gry do siebie. Graj po swojemu, śledź postępy i doskonal umiejętności z pomocą silnika analizy.
 
-Cechy:
+NAJWAŻNIEJSZE FUNKCJE
 
-* Obsługa wielu wariantów reguł, takich jak Morris dziewięciu mężczyzn i Morris dwunastu mężczyzn, reguła „latania” lub brak reguły „latania”
-* Graj przeciwko AI lub graj po obu stronach
-* Regulowana siła gry
-* Wysoce konfigurowalny
-* Motywy kolorystyczne
-* Dostępność
+KLASYCZNA ROZGRYWKA I WARIANTY
+Ciesz się tradycyjną grą planszową.
+* Wiele trybów gry: klasyczny młynek z dziewięcioma pionkami oraz warianty, takie jak młynek z dwunastoma pionkami, wariant Laskera i południowoafrykańska Morabaraba.
+* Silny przeciwnik AI: zmierz się z komputerem na 30 poziomach trudności, dopasowanych do graczy o różnych umiejętnościach.
+* Gra ze znajomym: zagraj lokalnie na jednym urządzeniu albo połącz dwa urządzenia w tej samej sieci WLAN.
+
+OPCJE DOSTOSOWANIA
+Dopasuj grę do siebie za pomocą wielu ustawień.
+* Elastyczne zasady: włącz lub wyłącz zasadę „latania” w końcówce albo inne popularne zasady domowe, aby grać w znanej sobie wersji.
+* Motywy wyglądu: dopasuj pole gry, wybierając tło planszy i wygląd pionków.
+* Własne kolory: zmień kolory pionków i planszy, aby poprawić kontrast i czytelność.
+* Pakiety dźwięków: wybierz motyw dźwiękowy, który towarzyszy grze.
+* Tryb ciemny i wibracje: tryb ciemny ułatwia grę przy słabym świetle. Możesz też ustawić wibracje przy ruchach.
+
+TRENING I ANALIZA
+Graj lepiej dzięki przydatnym narzędziom.
+* Analiza pozycji z pomocą AI: AI ocenia Twoją grę. Silnik podaje ocenę pozycji, która pomaga dostrzec szanse i zrozumieć błędy.
+* Nieograniczone cofanie i ponawianie oraz lista ruchów: cofaj ruchy, aby sprawdzać różne scenariusze. Czytelna, przewijana lista ruchów pozwala przejrzeć całą partię.
+* Import, eksport i udostępnianie partii: udostępniaj partie dzięki elastycznemu importowi i eksportowi. Kopiuj partie do i ze schowka albo korzystaj ze standardowego formatu PGN. Aplikacja otwiera pliki PGN bezpośrednio z urządzenia. Możesz też szybko pokazać sytuację, robiąc zrzut ekranu i dodając adnotacje taktyczne na planszy.
+
+ŚLEDŹ POSTĘPY
+Obserwuj swoje postępy w module statystyk.
+* Szczegółowe statystyki: zapisuj wyniki partii, w tym wygrane, przegrane i remisy na każdym poziomie trudności AI, aby widzieć, jak rosną Twoje umiejętności.
+
+WIELE JĘZYKÓW
+Korzystaj z aplikacji w wybranym języku.
+* Ponad 60 języków: aplikacja jest przetłumaczona na ponad 60 języków, w tym angielski, perski, niemiecki, węgierski, chiński, portugalski, arabski, francuski, hiszpański, turecki i wiele innych, dzięki czemu jest dostępna dla graczy na całym świecie.
+
+DOSTĘPNOŚĆ I WYGODA
+* Dla wszystkich: aplikacja została zaprojektowana z myślą o dostępności – ma czytelne etykiety dla czytników ekranu, planszę z dużymi oznaczeniami i obsługę wielu języków.
+* Opinie w aplikacji: za pomocą wbudowanego systemu opinii możesz wysyłać sugestie lub zgłaszać problemy zespołowi twórców.
+
+PORADY STRATEGICZNE DLA POCZĄTKUJĄCYCH
+* Graj na skrzyżowaniach linii, bo dają pionkom więcej możliwości ruchu.
+* Narożniki są słabe, bo można się z nich ruszyć w mniej kierunków.
+* Zostawiaj pionkom miejsce do ruchu.
+* Nie układaj młynków od razu. Zwykle gracz, który pierwszy ułoży młynek w fazie stawiania, łatwo zostaje zablokowany.
+* Czarne mają przewagę, bo stawiają ostatni pionek i mogą to zrobić strategicznie.
+* Podwójne ataki – pamiętaj, że gracze mogą atakować dwa punkty jednocześnie.
+
+Niezależnie od tego, czy wracasz do znanej gry, szukasz strategicznego wyzwania, czy odkrywasz młynka po raz pierwszy, ta aplikacja zapewnia przyjemną rozgrywkę z elastycznymi zasadami, silnym AI i konfigurowalnym interfejsem.
+
+Pobierz teraz i zacznij przygodę z młynkiem.
+
+OPCJONALNA ANALIZA PARTII PRZEZ AI (18+)
+Jeśli jest włączona w zatwierdzonej wersji, ściśle określone zadania analizy dotyczące wyłącznie gry mogą korzystać z lokalnej usługi Ollama na komputerze lub z wybranego przez użytkownika serwera proxy HTTPS. Odpowiedzi AI są wyraźnie oznaczone, mogą być niedokładne i nie stanowią profesjonalnej porady. Przed użyciem aplikacja pokazuje dokładnie, jakie dane gry zostaną wysłane, kto obsługuje serwer proxy i jaka jest jego polityka prywatności, oraz prosi o wyraźną zgodę. Nie ma ogólnego czatu ani importu ruchów wygenerowanych przez AI.
+
+Odpowiedzi AI można zgłaszać bez opuszczania aplikacji. Zgłoszenia domyślnie zawierają tylko metadane; tekst odpowiedzi jest dołączany dopiero po Twojej zgodzie oraz przejrzeniu go lub usunięciu jego fragmentów. Surowe zgłoszenia są przechowywane przez 30 dni, a zanonimizowane sumy według kategorii przez 12 miesięcy. Analiza AI jest domyślnie wyłączona i niedostępna, dopóki nie zostaną skonfigurowane bramka zgodności wydania i przekaźnik zgłoszeń.

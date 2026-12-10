@@ -1,0 +1,5 @@
+v4.5.1
+
+Ta aktualizacja zawiera różne ulepszenia i poprawki błędów, aby aplikacja działała jeszcze lepiej.
+
+* Przy zapisie partii do PGN zapisywany jest też obraz.

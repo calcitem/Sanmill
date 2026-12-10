@@ -1,0 +1,7 @@
+v4.2.0
+
+Ta aktualizacja zawiera różne ulepszenia i poprawki błędów, aby aplikacja działała jeszcze lepiej.
+
+- Ulepszono AI.
+- Obsługa zasad gry Dooz.
+- Dodano motyw monochromatyczny.

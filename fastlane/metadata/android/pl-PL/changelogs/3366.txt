@@ -1,0 +1,3 @@
+v3.3.3
+
+Naprawiono wyświetlanie arabskiego zamiast angielskiego w mniej popularnych ustawieniach regionalnych.

@@ -1,0 +1,3 @@
+v1.0.24
+
+* Obsługa uwzględniania mobilności pionków.

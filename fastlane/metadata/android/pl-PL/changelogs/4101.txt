@@ -1,0 +1,3 @@
+v4.7.3
+
+Naprawiono błąd przy pierwszym uruchomieniu po aktualizacji z v4.2.0, jeśli wcześniej ustawiono kolory: `LateInitializationError: Field '_colorSettingsBox@859236735' has not been initialized.`
