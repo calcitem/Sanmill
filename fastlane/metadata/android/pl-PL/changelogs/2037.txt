@@ -1,0 +1,3 @@
+v1.1.14
+
+* W Iranie domyślną zasadą jest wariant z dwunastoma pionkami.

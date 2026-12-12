@@ -1,0 +1,11 @@
+v3.5.0
+
+Nowe funkcje:
+
+* Dodano algorytm MCTS.
+* Nowy motyw kolorów GoldenJade.
+
+Ulepszenia:
+
+* W ustawieniach wybór koloru z palety zastąpiono suwakami.
+* Poprawiono wydajność, zwłaszcza w fazie latania.

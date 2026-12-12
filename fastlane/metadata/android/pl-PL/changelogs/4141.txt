@@ -1,0 +1,7 @@
+v4.11.0
+
+- Gdy widoczny jest pasek nawigacji po historii, przycisk „Ruchy” od razu pokazuje ruchy partii.
+- Dodano przycisk wklejania w oknie ruchów partii.
+- Okno wyboru koloru nie zamyka się po dotknięciu poza nim.
+- Naprawiono brak zmiany koloru współrzędnych po zmianie motywu.
+- Dodano motyw kolorów „Przezroczyste płótno”, przydatny przy ustawionym obrazie tła.

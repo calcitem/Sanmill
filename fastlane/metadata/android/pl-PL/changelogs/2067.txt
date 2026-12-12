@@ -1,0 +1,5 @@
+v1.1.18
+
+* Na poziomie 1 AI gra bardziej losowo, żeby było łatwiej.
+* Poprawiono znikanie ustawienia paska nawigacji na niektórych urządzeniach.
+* Poprawiono kolor tekstu wyróżnionej pozycji w menu bocznym.

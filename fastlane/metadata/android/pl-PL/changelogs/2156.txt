@@ -1,0 +1,6 @@
+v1.1.30
+
+* AI nie jest już zbyt agresywne w otwarciu, co łatwo prowadziło do porażek.
+* Maksymalny poziom trudności zwiększono z 20 do 30.
+* „Uwzględniaj mobilność pionków” jest domyślnie włączone.
+* Dodano ustawienie „Kolor wyróżnienia pionka”, domyślnie czerwony.

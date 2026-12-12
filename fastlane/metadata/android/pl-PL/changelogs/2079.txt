@@ -1,0 +1,3 @@
+v1.1.22
+
+W grze człowieka z AI, gdy obie strony wykonały wiele ruchów bez zbicia pionka przeciwnika, AI się zawieszało. Ten problem został naprawiony.

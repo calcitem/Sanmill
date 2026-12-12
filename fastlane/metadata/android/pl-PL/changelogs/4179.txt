@@ -1,0 +1,6 @@
+v4.13.0
+
+Obsługa ograniczenia powtarzania młynków.
+Ta zasada nie pozwala graczowi cofnąć pionka na poprzednie miejsce, aby
+od razu ponownie ułożyć młynek, jeśli tym pionkiem ułożył młynek
+w poprzedniej turze.

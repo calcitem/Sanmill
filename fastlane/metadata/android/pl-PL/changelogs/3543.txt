@@ -1,0 +1,3 @@
+v3.5.9
+
+Naprawiono znikanie przycisku „Ruch teraz” na pasku nawigacji po przejściu na stronę „Ustaw pozycję” i powrocie.

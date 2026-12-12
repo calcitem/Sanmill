@@ -1,0 +1,3 @@
+v1.0.22
+
+* Poprawiono zbyt wczesny atak białych z boków w 3. ruchu.

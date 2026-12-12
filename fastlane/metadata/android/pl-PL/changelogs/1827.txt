@@ -1,0 +1,4 @@
+v1.0.10
+
+* Przyspieszono myślenie nad dwoma pierwszymi ruchami.
+* Notacja na planszy jest pokazywana tylko po dwóch stronach.

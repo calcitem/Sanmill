@@ -1,0 +1,5 @@
+v1.1.9
+
+* Ulepszono tłumaczenie perskie (w toku).
+* Poprawiono strzałki opcji i przyciski nawigacji w językach RTL.
+* Poprawiono zbyt wysoko położoną ikonę animacji w języku arabskim.

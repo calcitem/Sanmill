@@ -1,0 +1,5 @@
+v1.0.5
+
+* Białe pionki oznaczono jako gracza 1, a czarne jako gracza 2
+* Zmieniono tekst „Podpowiedź” na „Informacje”
+* Poprawiono literówkę

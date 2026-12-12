@@ -1,0 +1,3 @@
+v1.1.21
+
+* Poprawiono kierunek ikon przycisków cofania i ruchu do przodu w układzie od prawej do lewej.

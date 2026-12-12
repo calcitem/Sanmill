@@ -1,0 +1,3 @@
+v1.1.5
+
+* Dodano maszynowe tłumaczenia na arabski, hiszpański, francuski, japoński, koreański, portugalski i rosyjski.

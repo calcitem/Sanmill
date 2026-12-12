@@ -1,0 +1,3 @@
+v4.13.1
+
+Naprawiono niewidoczne ikony plików w trybie ciemnym.

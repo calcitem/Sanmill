@@ -1,0 +1,3 @@
+v4.14.1
+
+Naprawiono problemy z dostępnością.
