@@ -1,0 +1,5 @@
+v1.1.39
+
+* KI Stärke in der Bewegungsphase verbessert.
+* Französische und Ungarische Übersetzung verbessert..
+* Android 4.1.x wird nicht weiter unterstützt.

@@ -1,0 +1,5 @@
+v4.5.1
+
+Dieses Update umfasst verschiedene Verbesserungen und Fehlerbehebungen, um die App für dich zu verbessern.
+
+* Speichert das Bild wenn das Spiel als PNG gespeichert wird.

@@ -1,0 +1,5 @@
+v1.0.20
+
+*Unterstützung von Spielvarianten mit zehn bzw. elf Spielsteinen.
+*Es kann eingestellt werden wie viele Steine übrig bleiben dürfen.
+*Verlauf zur Navigationsleiste hinzugefügt.

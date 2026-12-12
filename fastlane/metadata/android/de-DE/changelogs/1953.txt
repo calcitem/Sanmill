@@ -1,0 +1,4 @@
+v1.1.1
+
+* Unterstützung von Importen mit PlayOK Notation.
+* Unterstützung spezifischer N von "N-Züge Regeln".

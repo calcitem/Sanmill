@@ -1,0 +1,3 @@
+v1.0.22
+
+* Weißer Seitenangriff beim dritten Zug wurde behoben.

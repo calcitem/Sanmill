@@ -1,0 +1,5 @@
+v1.1.16
+
+* Auf Geräten mit großen Bildschirmen wird die Statusleiste angezeigt.
+* Navigationsleiste wird nicht angezeigt, wenn das Bildformat geringer als 1.7 ist.
+* Übersetzung nach Farsi (Persische Sprache) verbessert

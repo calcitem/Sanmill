@@ -1,0 +1,7 @@
+v4.5.0
+
+Dieses Update umfasst verschiedene Verbesserungen und Fehlerbehebungen, um die App für dich zu verbessern.
+
+* Android: Unterstützung für das Öffnen von PNG Dateien über den Dateibrowser.
+* Steinnummer kann nicht mehr verändert werden.
+* Steinnummer wird nur angezeigt, sofern sie nicht 0 entspricht.

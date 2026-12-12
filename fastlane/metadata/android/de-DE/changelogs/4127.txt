@@ -1,0 +1,3 @@
+v4.10.1
+
+Die Lesbarkeit des Zahlentools im Nachtmodus wurde korrigiert.

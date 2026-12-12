@@ -1,0 +1,3 @@
+v4.10.0
+
+Die aktuelle Auswahl in der Zugliste wird nun optisch hervorgehoben.

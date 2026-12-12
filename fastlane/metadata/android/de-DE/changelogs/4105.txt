@@ -1,0 +1,3 @@
+v4.8.0
+
+Möglichkeit zum automatischen Neustart nach einem Game Over hinzugefügt.

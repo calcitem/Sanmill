@@ -1,0 +1,3 @@
+v4.7.3
+
+Es wurde ein Fehler behoben bei dem bei einem Update von v4.2.0 ein Fehler auftrat, sofern Farben vom Spieler verändert wurden: `LateInitializationError: Field '_colorSettingsBox@859236735' has not been initialized.`

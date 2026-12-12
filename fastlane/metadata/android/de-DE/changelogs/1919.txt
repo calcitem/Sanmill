@@ -1,0 +1,3 @@
+v1.0.23
+
+* Unterstützung diverser Formate beim Importieren von Zuglisten

@@ -1,0 +1,4 @@
+v1.1.23
+
+* Farbe von unplatzierten Steinen wurde den Brettlinienfarben angepasst.
+* Schweizerdeutsche Übersetzung hinzugefügt (andauernd).

@@ -1,0 +1,4 @@
+v1.0.17
+
+*Unterstützung von Textgrößeneinstellungen (Änderungen erfordern einen Neustart der App).
+*Stummschaltung bleibt aktiv wenn Züge zurückgenommen werden (einstellbar)

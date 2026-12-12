@@ -1,0 +1,4 @@
+v4.0.5
+
+* Unterstützung für Singhalesisch hinzugefügt.
+* Spanische Übersetzung aktualisiert.

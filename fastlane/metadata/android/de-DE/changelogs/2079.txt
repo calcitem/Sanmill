@@ -1,0 +1,3 @@
+v1.1.22
+
+Im Spiel „Menschen gegen KI“ konnte es geschehen, dass beide Seiten zwar zahlreiche Züge ausgeführt, aber über viele Züge hinweg keine Figuren des Gegners geschlagen haben, woraufhin die KI einfror. Dieses Problem wurde behoben.

@@ -1,0 +1,3 @@
+v4.13.1
+
+Ein Fehler wurde behoben der Dateiicons daran hinderte angezeigt zu werden, sofern der Nachtmodus aktiviert war.

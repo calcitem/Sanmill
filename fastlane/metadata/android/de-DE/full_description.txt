@@ -1,16 +1,55 @@
-Ein Mühle-Brettspielprogramm, das viele Regelvarianten unterstützt.
+Ein klassisches „Neun-Steine“-Erlebnis 
 
-Spielregeln:
+Entdecken Sie mit dieser digitalen Version die Strategie von „Neun-Steine“, auch bekannt als „Mill-Spiel“, neu. Ganz gleich, ob Sie ein erfahrener Spieler sind oder das Spiel gerade erst kennenlernen – diese App bietet Ihnen die Möglichkeit, dieses zeitlose Brettspiel zu erlernen und zu genießen. 
 
-* Wenn ein Spieler drei Steine in einer geraden Linie setzt, dann hat er eine Mühle und darf einen gegnerischen Stein vom Spielbrett nehmen.
-* Ein Spieler mit nur zwei Steinen kann keine Mühlen mehr bekommen und verliert deshalb.
-* Ein Spieler kann auch mit mehr als drei Steinen verlieren, wenn sein Gegner ihn so blockiert hat, daß er seine Steine nicht mehr bewegen kann.
+Entdecken Sie die Funktionen des Spiels, die speziell zum Lernen, Üben und Anpassen entwickelt wurden. Sie können das Spiel ganz nach Ihren Vorstellungen spielen, Ihre Fortschritte verfolgen und Ihre Fähigkeiten mit Hilfe einer Analyse-Engine verbessern. 
 
-Funktionen:
+HAUPTMERKMALE 
 
-* Unterstützt viele Regelvarianten wie "Nine Men's Morris" und "Twelve Men's Morris", mit und ohne Fliegen/Springen
-* Spiele gegen den Computer oder einen menschlichen Gegner
-* Einstellbare Spielstärke
-* Sehr konfigurierbar
-* Farbthemen
-* Barrierefreiheit
+KLASSISCHES SPIEL UND VARIANTEN 
+Genießen Sie das Erlebnis dieses traditionellen Brettspiels. 
+* Mehrere Spielmodi: Spielen Sie das klassische „Nine Men’s Morris“ sowie Varianten wie „Twelve Men’s Morris“, „Lasker Morris“ und die südafrikanische Variante „Morabaraba“. 
+* Starker KI-Gegner: Fordern Sie einen Computergegner mit 30 verschiedenen Schwierigkeitsstufen heraus, die so konzipiert sind, dass sie Spielern unterschiedlicher Spielstärken ein passendes Spiel bieten. 
+* Mit einem Freund spielen: Fordere einen Freund lokal auf einem einzigen Gerät heraus oder verbinde zwei Geräte über dasselbe WLAN. 
+
+ANPASSUNGSMÖGLICHKEITEN 
+Passe das Spiel mit einer Reihe von Einstellungen an deine Vorlieben an. 
+* Flexible Regeln: Du kannst die „Flying“-Endspielregel aktivieren oder deaktivieren oder andere gängige Hausregeln umschalten, um das Spiel an die dir vertraute Version anzupassen. 
+* Visuelle Themen: Gestalte deinen Spielbereich individuell mit einer Auswahl an Spielbretthintergründen und Spielstein-Designs. 
+* Benutzerdefinierte Farbauswahl: Passen Sie die Farben der Spielsteine und des Spielbretts an, um einen besseren Kontrast und eine bessere Sichtbarkeit zu erzielen. 
+* Soundpakete: Wählen Sie aus verschiedenen Audio-Themen für akustisches Feedback während Ihres Spiels. 
+* Dunkelmodus & Haptik: Ein Dunkelmodus ist für komfortables Spielen bei schwachem Licht verfügbar. Sie können auch das haptische Feedback für Züge anpassen. 
+
+TRAININGS- & ANALYSE-SUITE Verbessern Sie Ihr Spiel mit einigen hilfreichen Tools. 
+* KI-gestützte Positionsanalyse: Nutzen Sie die KI, um Feedback zu Ihrer Partie zu erhalten. Die Engine liefert Positionsbewertungen, die Ihnen helfen, Chancen zu erkennen und Fehler zu verstehen. 
+* Unbegrenztes Rückgängig/Wiederherstellen & Zugliste: Sie können Züge rückgängig machen, um verschiedene Szenarien zu erkunden. Eine übersichtliche, scrollbare Zugliste ermöglicht es Ihnen, den gesamten Spielverlauf nachzuvollziehen. 
+* Partien importieren, exportieren & teilen: Teilen Sie Ihre Partien mithilfe flexibler Import- und Exportoptionen. Kopieren Sie Partien in die und aus der Zwischenablage oder nutzen Sie das Standard-PGN-Dateiformat. Die App kann PGN-Dateien direkt von Ihrem Gerät öffnen. Sie können auch schnell eine visuelle Darstellung teilen, indem Sie einen Screenshot machen und taktische Anmerkungen auf dem Brett hinzufügen. 
+
+VERFOLGEN SIE IHRE FORTSCHRITTE 
+Verfolgen Sie Ihre Fortschritte mit dem Statistikmodul. 
+* Detaillierte Spielstatistiken: Führen Sie Buch über Ihre Partien, einschließlich Ihrer Sieg-/Niederlage-/Unentschieden-Bilanz gegen jeden KI-Schwierigkeitsgrad, um zu sehen, wie sich Ihre Fähigkeiten im Laufe der Zeit entwickeln. 
+
+MEHRSPRACHIGE UNTERSTÜTZUNG 
+Nutzen Sie die App in Ihrer bevorzugten Sprache. 
+* Unterstützt über 60 Sprachen: Die App ist in über 60 Sprachen lokalisiert, darunter Englisch, Persisch, Deutsch, Ungarisch, Chinesisch, Portugiesisch, Arabisch, Französisch, Spanisch, Türkisch und viele mehr, wodurch die Zugänglichkeit für ein globales Publikum gewährleistet ist. 
+
+BARRIEREFREIHEIT & LEBENSQUALITÄT 
+* Für alle entwickelt: Die App wurde unter Berücksichtigung der Barrierefreiheit konzipiert und bietet klare Beschriftungen für Screenreader, Optionen für großformatige Spielbretter sowie mehrsprachige Unterstützung. 
+* In-App-Feedback: Über das integrierte Feedback-System kannst du Vorschläge senden oder Probleme an das Entwicklerteam melden. 
+
+STRATEGIE-TIPPS FÜR NEUE SPIELER 
+* Spiele auf den Kreuzpunkten, da sie den Figuren mehr Bewegungsfreiheit bieten. 
+* Ecken sind schwach, da der Spieler dort nur in wenige Richtungen ziehen kann. 
+* Gib der Figur Platz zum Ziehen. 
+* Bilde nicht sofort eine Mühle. In der Regel wird der erste Spieler, der in der Platzierungsphase eine „Mühle“ bildet, leicht blockiert. 
+* Schwarz hat einen Vorteil, da es den letzten Stein strategisch platzieren darf. 
+* Doppelangriffe – beachten Sie, dass Spieler zwei Punkte gleichzeitig angreifen können. 
+
+Ganz gleich, ob Sie ein bekanntes Spiel erneut spielen, nach einer strategischen Herausforderung suchen oder Morris-Spiele zum ersten Mal entdecken – diese App bietet ein unterhaltsames Erlebnis mit flexiblen Regeln, einer leistungsfähigen KI und einer anpassbaren Benutzeroberfläche. 
+
+Lade die App jetzt herunter, um deine Reise mit dem Spiel „Mill“ zu beginnen. 
+
+OPTIONALE KI-SPIELANALYSE (18+) 
+Wenn diese Funktion in einer zugelassenen Version aktiviert ist, können festgelegte, rein spielbezogene Analyseaufgaben einen lokalen Ollama-Desktop-Dienst oder einen vom Nutzer gewählten HTTPS-Proxy nutzen. KI-Antworten sind deutlich gekennzeichnet, können ungenau sein und stellen keine professionelle Beratung dar. Vor der Nutzung zeigt die App die exakt gesendeten Spieldaten, den Proxy-Betreiber und die Datenschutzerklärung an und bittet um ausdrückliche Zustimmung. Es gibt keinen allgemeinen Chat und keinen Import von KI-generierten Zügen. 
+
+KI-Antworten können gemeldet werden, ohne die App zu verlassen. Berichte enthalten standardmäßig nur Metadaten; der Antworttext wird erst einbezogen, nachdem Sie dem zugestimmt und ihn überprüft oder redigiert haben. Rohberichte werden 30 Tage lang aufbewahrt, anonymisierte Kategoriesummen 12 Monate lang. Die KI-Analyse ist standardmäßig deaktiviert und steht nur zur Verfügung, wenn die Freigabekontrolle und die Weiterleitung von Berichten konfiguriert sind.

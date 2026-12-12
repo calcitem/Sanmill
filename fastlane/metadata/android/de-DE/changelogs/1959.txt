@@ -1,0 +1,3 @@
+v1.1.3
+
+* Bei Abstürzen funktioniert der Email-Versand nun auch mit Android 11 Geräten.

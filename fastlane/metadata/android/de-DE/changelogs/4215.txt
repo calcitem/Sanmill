@@ -1,0 +1,3 @@
+v4.14.3
+
+Ein Fehler wurde behoben, der es Spielern erlaubte einen Spielstein von einer Mühle zu entfernen, auch wenn die Regeln dies nicht erlaubten.

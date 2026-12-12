@@ -1,0 +1,3 @@
+v1.1.13
+
+* Automatische Übersetzungen für Kanadisch/Norwegisch/Usbekisch und Vietnamesisch hinzugefügt..

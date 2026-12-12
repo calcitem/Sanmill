@@ -1,0 +1,3 @@
+v4.14.2
+
+Dieses Update umfasst verschiedene Verbesserungen und Fehlerbehebungen, um die App für dich zu verbessern.

@@ -1,0 +1,5 @@
+v3.8.0
+
+* Unterstützung für die Hintergrundauswahl.
+* Die KI ist nun stärker in den Zügen fünf und sechs wenn als Weiß gespielt wird.
+* Die Brasilianisch-Portugiesische Übersetzung wurde verbessert.

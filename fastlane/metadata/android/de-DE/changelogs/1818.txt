@@ -1,0 +1,3 @@
+v1.0.8
+
+*Unterstützung von Rücknahme. Ein Zug kann nun zurückgenommen werden um einen besseren Zug zu machen.

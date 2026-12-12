@@ -1,0 +1,3 @@
+v3.5.13
+
+Ein Fehler wurde behoben, durch welchen die Zügeliste beim tippen manchmal nicht reagierte.

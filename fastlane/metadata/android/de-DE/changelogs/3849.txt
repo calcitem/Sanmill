@@ -1,0 +1,3 @@
+v4.0.3
+
+* DB Strategie angepasst um zu vermeiden, dass KI Steine im "Mixed" Modus maximiert werden.

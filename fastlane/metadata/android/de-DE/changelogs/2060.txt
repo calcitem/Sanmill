@@ -1,0 +1,3 @@
+v1.1.17
+
+* Die Farbe der Werkzeugleiste kann angepasst werden

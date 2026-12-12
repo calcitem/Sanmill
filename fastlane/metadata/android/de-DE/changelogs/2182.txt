@@ -1,0 +1,4 @@
+v1.1.36
+
+* Symbolanzeigeprobleme bei rechts-nach-links Layout wurde verbessert.
+* Arabische Übersetzung verbessert

@@ -1,0 +1,3 @@
+v1.1.14
+
+* Bei Landeseinstellung Iran wurde der Modus mit zwölf Spielsteinen als Standard angelegt.

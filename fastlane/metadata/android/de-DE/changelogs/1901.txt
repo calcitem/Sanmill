@@ -1,0 +1,3 @@
+v1.0.21
+
+*Unterstützung fürs exportieren und importieren des Spiels.

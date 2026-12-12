@@ -1,0 +1,8 @@
+v1.1.38
+
+* Unterstützung für das Entfernen einer noch nicht platzierten Figur – Wenn ein Spieler in der Platzierungsphase die Mühle bildet, kann er die noch nicht platzierte Figur des Gegners entfernen und anschließend einen Zug ausführen.
+* Unterstützung von N-Züge Regeln in der Schlussphase.
+* Bewertungsbedingung der N-Züge Regeln von > zu = angepasst.
+* Unterstützung der Einstellung für dreifache Wiederholungen.
+* Unterstützung für das Einstellen des Stils von Punkten und der Punktbreite.
+* Unterstützung des Imports von GoldToken Zügelisten.

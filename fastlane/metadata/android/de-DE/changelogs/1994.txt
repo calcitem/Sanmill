@@ -1,0 +1,5 @@
+v1.1.8
+
+* Benutzeroberflächenprobleme bzgl. Rechts zu Links behoben.
+* Englische Übersetzung verbessert.
+* Im Menü werden nun die Sprachen selbst statt deren Shortcodes angezeigt.

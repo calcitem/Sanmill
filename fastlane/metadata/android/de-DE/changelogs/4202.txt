@@ -1,0 +1,4 @@
+v4.14.0
+
+* Unterstützung russischer Spielregeln.
+* Barrierefreiheit: Falsche Screenreader ausgaben für die Brettnotationen wurden korrigiert.

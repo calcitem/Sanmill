@@ -1,0 +1,7 @@
+v4.11.0
+
+- Es wurde die Möglichkeit hinzugefügt, die Spielzüge direkt anzuzeigen, wenn die Schaltfläche „Züge“ angeklickt wird, sofern die Navigationsleiste für den Verlauf eingeblendet ist.
+- "Einfügen"-Knopf wurde zum Zügedialog hinzugefügt.
+- Sichergestellt, dass der Farbauswahldialog offen bleibt wenn Spieler außerhalb der Dialogbox tippen.
+- ein Fehler wurde behoben der verhinderte, dass die Textfarbe der Koordinaten sich nicht änderte, wenn das Farbschema geändert wurde.
+- Das Farbschema „Transparent Canvas“ wurde zu den Farbeinstellungen hinzugefügt. Dies ist nützlich, wenn ein Hintergrundbild festgelegt ist.

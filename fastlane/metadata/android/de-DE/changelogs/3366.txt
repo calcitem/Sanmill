@@ -1,0 +1,3 @@
+v3.3.3
+
+Ein Fehler wurde behoben, durch welchen in manchen Regionen standardmäßig Arabisch statt Englisch als Sprache ausgewählt wurde.
