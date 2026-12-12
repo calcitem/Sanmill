@@ -1,0 +1,3 @@
+v1.1.34
+
+* Aggressivität von Weiß in der Startphase verringert, wodurch Spiele sehr früh verloren werden konnten.

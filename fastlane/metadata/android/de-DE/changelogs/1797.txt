@@ -1,0 +1,5 @@
+v1.0.5
+
+*Anzeige von weißen Steinen als Spieler 1 und schwarzen als Spieler 2
+*Text von "Hint" zu "Info" geändert
+*Tippfehler korrigiert

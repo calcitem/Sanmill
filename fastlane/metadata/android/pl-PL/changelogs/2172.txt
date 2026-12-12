@@ -1,0 +1,3 @@
+v1.1.34
+
+Białe nie grają już zbyt agresywnie w otwarciu, co mogło szybko kończyć się porażką.

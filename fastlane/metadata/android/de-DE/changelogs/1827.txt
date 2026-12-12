@@ -1,0 +1,4 @@
+v1.0.10
+
+*Denkzeit während der ersten beiden Züge reduziert.
+*Anzeige der Notation auf dem Brett nur auf zwei Seiten.

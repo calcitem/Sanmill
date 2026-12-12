@@ -1,0 +1,3 @@
+v4.15.0
+
+Die Spielengine wurde modifiziert um repetitive Unentschieden zu vermeiden, wodurch aggressivere und variantenreichere Strategien gefördert werden.

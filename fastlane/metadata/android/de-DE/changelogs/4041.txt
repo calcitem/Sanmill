@@ -1,0 +1,7 @@
+v4.3.0
+
+Dieses Update umfasst verschiedene Verbesserungen und Fehlerbehebungen, um die App für dich zu verbessern.
+
+* Unterstützung für die Anzeige von Zahlen auf Steinen.
+* Unterstützung für das Speichern von Spielbrettbildern in der Galerie (Android 10 aufwärts).
+* Verbesserung der KI.

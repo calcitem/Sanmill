@@ -1,0 +1,5 @@
+v1.1.18
+
+* Auf Schwierigkeitsstufe 1 macht die KI zufällige Züge um den Schwierigkeitsgrad zu reduzieren.
+* Ein Fehler wurde behoben, bei dem die Werkzeugleiste auf manchen Geräten verschwand.
+* Textfarbe von ausgewählten Gegenständen korrigiert.

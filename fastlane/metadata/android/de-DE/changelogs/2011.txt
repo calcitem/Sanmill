@@ -1,0 +1,6 @@
+v1.1.10
+
+* Optionspfeilprobleme in Sprachen mit rechtsläufiger Schrift behoben.
+* Übersetzung nach Farsi (Persische Sprache) verbessert (andauernd).
+* Englische Übersetzung verbessert.
+* Automatische Übersetzungen für Bulgarisch/Bengalisch/Dänisch/Griechisch/Estnisch/Finnisch/Gujarati/Kroatisch/Indonesisch/Litauisch/Lettisch/Mazedonisch/Malaiisch/Niederländisch/Slowakisch/Slowenisch/Albanisch/Serbisch/Schwedisch/Telugu und Thai hinzugefügt.

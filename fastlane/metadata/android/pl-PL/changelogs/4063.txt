@@ -1,0 +1,7 @@
+v4.5.0
+
+Ta aktualizacja zawiera różne ulepszenia i poprawki błędów, aby aplikacja działała jeszcze lepiej.
+
+* Android: otwieranie plików PGN z menedżera plików telefonu.
+* Naprawiono brak przekształcania numerów pionków.
+* Numer pionka jest pokazywany tylko, gdy jest różny od 0.

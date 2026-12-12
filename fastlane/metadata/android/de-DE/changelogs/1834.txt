@@ -1,0 +1,3 @@
+v1.0.12
+
+*Die KI kann nun dazu gezwungen einen Zug zu machen während sie noch nachdenkt.

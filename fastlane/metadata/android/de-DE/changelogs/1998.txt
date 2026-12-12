@@ -1,0 +1,5 @@
+v1.1.9
+
+* Übersetzung nach Farsi (Persische Sprache) verbessert (andauernd).
+* Navigationsprobleme bzgl. Pfeilen und Buttons in Sprachen mit linksläufiger Schrift behoben.
+* Animationshöhe bei arabischer Sprache korrigiert.

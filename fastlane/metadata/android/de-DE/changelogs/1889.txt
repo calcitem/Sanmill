@@ -1,0 +1,3 @@
+v1.0.19
+
+*Farsi (Persische Sprache) wurde als automatische Übersetzung hinzugefügt.

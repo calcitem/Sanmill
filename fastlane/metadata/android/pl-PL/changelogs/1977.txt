@@ -1,0 +1,4 @@
+v1.1.6
+
+* Opinie można przesyłać bezpośrednio w aplikacji, dodając adnotacje i tekst do zrzutu ekranu bieżącej strony.
+* Ulepszono tłumaczenia rumuńskie i węgierskie.

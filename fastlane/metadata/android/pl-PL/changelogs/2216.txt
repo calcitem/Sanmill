@@ -1,0 +1,3 @@
+v1.1.41
+
+Aktualizacja do Fluttera 2.10.1.

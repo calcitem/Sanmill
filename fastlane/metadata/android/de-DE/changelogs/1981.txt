@@ -1,0 +1,3 @@
+v1.1.7
+
+* Automatische Übersetzungen für Hindi/Italienisch/Polnisch und Türkisch hinzugefügt..

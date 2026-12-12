@@ -1,0 +1,5 @@
+v4.0.0
+
+- Unterstützung für Perfect AI hinzugefügt, wodurch die Herausforderung und Immersion erhöht wird. Danke an Gábor Gévay und Gábor Danner.
+- Unterstützung von PNG Übertragung von Mobile zu PC
+- Material3 Design aktualisiert.

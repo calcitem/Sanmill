@@ -1,0 +1,3 @@
+v3.6.0
+
+Unterstützung der Anzeige für einen Positionsvorteilindikator.

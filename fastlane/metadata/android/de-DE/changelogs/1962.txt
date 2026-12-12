@@ -1,0 +1,3 @@
+v1.1.4
+
+* Sprache kann nun zu Englisch, Deutsch, Persisch, Ungarisch, Rumänisch, und Chinesisch eingestellt werden.

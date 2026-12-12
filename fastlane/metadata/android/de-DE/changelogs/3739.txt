@@ -1,0 +1,6 @@
+v3.7.0
+
+* Übersetzungen in verschiedenen Sprachen wurden verbessert.
+* Die Qt Anwendung unterstützt nun offiziell das Laden der Perfect Database.
+  Mobile Anwendungen unterstützen das Laden der Perfect Database aktuell nicht.
+  Um die Perfect Database zu verwenden, laden sie bitte die PC Version des Programms herunter.

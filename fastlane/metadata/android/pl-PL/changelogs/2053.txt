@@ -1,0 +1,5 @@
+v1.1.16
+
+* Pasek stanu jest widoczny na urządzeniach z dużym ekranem.
+* Ustawienie paska nawigacji jest ukryte, gdy proporcje okna są mniejsze niż 1,7.
+* Ulepszono tłumaczenie perskie.

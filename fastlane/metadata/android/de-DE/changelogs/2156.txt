@@ -1,0 +1,6 @@
+v1.1.30
+
+* Aggressivität der KI in der Startphase verringert, wodurch Spiele sehr früh verloren werden konnten.
+* Höchste Schwierigkeitseinstellung von 20 auf 30 erhöht.
+* Die Einstellung, dass die KI die Mobilität der Steine in ihre Berechnungen mit einbezieht wurde standardmäßig aktiviert.
+* "Stein Hervorheben" Farbeinstellungen hinzugefügt und Rot als Standard ausgewählt.

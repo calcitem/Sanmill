@@ -1,0 +1,3 @@
+v1.1.20
+
+* Fähigkeiten der KI verbessert, besonders während der Bewegungsphase und auf hohen Schwierigkeitsstufen.

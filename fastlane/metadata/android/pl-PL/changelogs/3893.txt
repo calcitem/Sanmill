@@ -1,0 +1,4 @@
+v4.0.5
+
+* Dodano obsługę syngaleskiego.
+* Zaktualizowano tłumaczenie hiszpańskie.

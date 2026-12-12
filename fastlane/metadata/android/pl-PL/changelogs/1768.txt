@@ -1,0 +1,3 @@
+v1.0.3
+
+* Gdy gracz wygra na najwyższym poziomie trudności, okno pokazuje przyciski „Zacznij od nowa”/„Anuluj” zamiast „Tak”/„Nie”.

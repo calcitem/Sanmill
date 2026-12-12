@@ -1,0 +1,7 @@
+v2.0.13
+
+* Das Teilen von GIFs wird unterstützt.
+* Gesten auf der gleichen Seite wurden deaktiviert.
+* Schatten zu unplatzierten und entfernten Steinen hinzugefügt.
+* Statusleistenfarbe auf weiß festgelegt.
+* Schwammige Kanten von Steinen am Spielfeldrand behoben.

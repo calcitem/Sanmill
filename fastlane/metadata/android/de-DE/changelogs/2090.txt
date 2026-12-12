@@ -1,0 +1,4 @@
+v1.1.24
+
+* Zähler der unplatzierten Steine wird standardmäßig angezeigt.
+* Finnische Übersetzung verbessert.

@@ -1,0 +1,11 @@
+v3.5.0
+
+Neue Features:
+
+* MCTS Algorithmus hinzugefügt.
+* ein neues GoldenJade Farbschema hinzugefügt.
+
+Verbesserungen:
+
+* In den Einstellungen wurde der Stil des Farbauswahlfelds von „Color Panel Picker“ auf „Color Slide Picker“ geändert.
+* Performanceverbesserungen, vornehmlich in der Flugphase.

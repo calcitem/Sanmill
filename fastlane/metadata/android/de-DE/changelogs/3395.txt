@@ -1,0 +1,7 @@
+v3.4.0
+
+1. Es wurde eine Einstellung für die Reaktionsverzögerung der KI hinzugefügt. Wenn Sie den Eindruck haben, dass sich die KI zu schnell bewegt und es schwierig ist, die Züge klar zu erkennen, können Sie diesen Wert erhöhen.
+
+2. Es wurde ein Problem behoben, bei dem beim Bilden einer Mühle der Zug, der die Mühle bildet, nicht immer zuerst angezeigt wurde, sondern zusammen mit dem Abzugszug, wodurch unklar war, wie die KI die Mühle gebildet hat.
+
+3. Es wurde das Problem behoben, bei dem der rote Kreis, der ein ausgewähltes Teil kennzeichnet, nicht auf ein neues Teil übertragen wurde, wenn man auf ein anderes Teil statt auf das ausgewählte Teil tippte.

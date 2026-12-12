@@ -1,0 +1,6 @@
+v4.13.0
+
+Unterstützung zur Eindämmung der Entstehung wiederholter Mühlen.
+Diese Regel hindert einen Spieler daran einen Stein zurück zu seiner ursprünglichen Position zurückzusetzen um
+direkt eine weitere Mühle zu bilden, wenn der Stein im vorangegangenen Zug dazu verwendet wurde eine Mühle im
+vorangegangenen Zug zu bilden.

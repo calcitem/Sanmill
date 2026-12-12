@@ -1,0 +1,3 @@
+v4.1.0
+
+* Beheben eines Fehlers der dazu führte, dass zufälliger Algorithmus nicht funktionierte während Perfect Database deaktiviert war.

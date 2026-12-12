@@ -1,0 +1,4 @@
+v.1.0.13
+
+*Zwei Mal auf zurück drücken um die App zu beenden.
+*Beim ersten Start erscheint ein Popup zur Privacy Policy.

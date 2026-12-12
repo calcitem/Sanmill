@@ -1,1 +1,1 @@
-Flutter Mühle-Brettspiel-App, die viele Regelvarianten unterstützt
+Mühle-Brettspiel-App, die viele Regelvarianten unterstützt in Flutter programmiert

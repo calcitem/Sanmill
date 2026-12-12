@@ -1,0 +1,3 @@
+v1.0.3
+
+*Anzeige von Neustart/abbrechen Buttons statt ja/nein Buttons in Dialogen wenn der Spieler auf der höchsten Schwierigkeitsstufe gewinnt.

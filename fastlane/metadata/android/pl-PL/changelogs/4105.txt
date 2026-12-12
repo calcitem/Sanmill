@@ -1,0 +1,3 @@
+v4.8.0
+
+Możliwość automatycznego rozpoczęcia nowej gry po zakończeniu.

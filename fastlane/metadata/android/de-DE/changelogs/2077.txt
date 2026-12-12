@@ -1,0 +1,3 @@
+v1.1.21
+
+* Im rechts-nach-links Layout wurden die Icons für Zug vorwärts und Zug zurücknehmen korrigiert.

@@ -1,0 +1,4 @@
+v1.0.13
+
+* Dwukrotne „Wstecz” zamyka aplikację.
+* Przy pierwszym uruchomieniu pokazywana jest polityka prywatności.

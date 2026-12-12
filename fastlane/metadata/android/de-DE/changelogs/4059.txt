@@ -1,0 +1,6 @@
+v4.4.0
+
+Dieses Update umfasst verschiedene Verbesserungen und Fehlerbehebungen, um die App für dich zu verbessern.
+
+* Unterstützung für wandelbares Spielbrett.
+* Neun-Steine Modus: Perfect Database Dateien für die ersten 8 Züge implementiert..

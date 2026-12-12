@@ -1,0 +1,3 @@
+v4.0.3
+
+* Dostosowano strategię bazy, aby w trybie mieszanym AI nie maksymalizowało liczby swoich pionków.

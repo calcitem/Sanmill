@@ -1,0 +1,3 @@
+v3.5.8
+
+Ein Fehler, bei dem der Bildschirm grau wurde, sofern ein Spiel in einem Unentschieden endete wurde behoben.

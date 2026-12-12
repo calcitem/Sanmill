@@ -1,0 +1,7 @@
+v4.2.0
+
+Dieses Update umfasst verschiedene Verbesserungen und Fehlerbehebungen, um die App für dich zu verbessern.
+
+- KI verbessert.
+- Unterstützung für die Regeln von Tick-Tack-Toe.
+- Monochromes Farbschema hinzugefügt.
